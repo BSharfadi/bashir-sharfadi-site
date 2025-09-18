@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bashir Sharfadi — AI in Journalism Advocate</title>
+  <meta name="description" content="Bashir Sani Abubakar (Bashir Sharfadi): AI in Journalism advocate & community builder from Northern Nigeria." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js" defer></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <style>
+    .text-au { color: var(--au-red); }
+    .bg-au { background-color: var(--au-red); }
+    .border-au { border-color: var(--au-red); }
+    .grad-bar { background: linear-gradient(90deg, var(--au-red), var(--au-yellow)); }
+  </style>
+</head>
+<body class="bg-[var(--au-cream)] text-slate-800 dark:bg-[var(--au-slate)] dark:text-slate-100">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/70 dark:bg-black/30 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="font-bold text-xl">Bashir Sharfadi</a>
+      <button id="mobileToggle" class="md:hidden px-3 py-1 rounded border border-slate-300 dark:border-slate-700 text-sm">Menu</button>
+      <nav class="hidden md:flex gap-6">
+        <a href="#about" class="hover:text-au">About</a>
+        <a href="#impact" class="hover:text-au">Impact</a>
+        <a href="#awards" class="hover:text-au">Awards</a>
+        <a href="#facebook" class="hover:text-au">Facebook</a>
+        <a href="#tiktok" class="hover:text-au">TikTok</a>
+        <a href="#linkedin" class="hover:text-au">LinkedIn</a>
+        <a href="#trainings" class="hover:text-au">Trainings</a>
+        <a href="#media" class="hover:text-au">Media</a>
+        <a href="#testimonials" class="hover:text-au">Testimonials</a>
+        <a href="#contact" class="hover:text-au">Contact</a>
+      </nav>
+      <button id="themeToggle" class="px-3 py-1 rounded-full border border-slate-300 dark:border-slate-700 text-sm">🌙/☀️</button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden px-4 pb-3">
+      <nav class="flex flex-col gap-2">
+        <a href="#about" class="py-1">About</a>
+        <a href="#impact" class="py-1">Impact</a>
+        <a href="#awards" class="py-1">Awards</a>
+        <a href="#facebook" class="py-1">Facebook</a>
+        <a href="#tiktok" class="py-1">TikTok</a>
+        <a href="#linkedin" class="py-1">LinkedIn</a>
+        <a href="#trainings" class="py-1">Trainings</a>
+        <a href="#media" class="py-1">Media</a>
+        <a href="#testimonials" class="py-1">Testimonials</a>
+        <a href="#contact" class="py-1">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">AI in Journalism Advocate & Community Builder</h1>
+      <p class="mt-4 text-lg opacity-90">Managing Editor, Arewa Updates Media Hub LTD — Training & Empowering Journalists Across Northern Nigeria</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="#contact" class="px-5 py-3 rounded-xl bg-au text-white">Book a Training</a>
+        <a href="#socials" class="px-5 py-3 rounded-xl border border-au text-au">Follow Me Online</a>
+      </div>
+      <div class="mt-4 text-sm">
+        <span class="mr-3">📞 <a href="https://wa.me/2349035830253" class="underline">+2349035830253</a></span>
+        <span class="mr-3">✉️ <a href="mailto:sharfaditech@gmail.com" class="underline">sharfaditech@gmail.com</a></span>
+        <span>📍 Kano, Nigeria</span>
+      </div>
+
+      <!-- KPI strip -->
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5 text-center">
+          <div class="text-2xl font-bold" data-counter data-target="200">0</div>
+          <div class="text-xs opacity-70">Journalists Trained</div>
+        </div>
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5 text-center">
+          <div class="text-2xl font-bold" data-counter data-target="102000">0</div>
+          <div class="text-xs opacity-70">Facebook Followers</div>
+        </div>
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5 text-center">
+          <div class="text-2xl font-bold" data-counter data-target="30">0</div>
+          <div class="text-xs opacity-70">Campaigns</div>
+        </div>
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5 text-center">
+          <div class="text-2xl font-bold" data-counter data-target="8">0</div>
+          <div class="text-xs opacity-70">Years Experience</div>
+        </div>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="absolute -inset-2 grad-bar blur-xl opacity-40 rounded-full"></div>
+      <img src="assets/images/portrait.jpg" alt="Bashir portrait" class="relative rounded-3xl w-full object-cover" />
+    </div>
+  </section>
+
+  <!-- Socials -->
+  <section id="socials" class="max-w-6xl mx-auto px-4">
+    <div class="section-bar mb-6"></div>
+    <div class="flex flex-wrap gap-3">
+      <a class="px-4 py-2 rounded-full border border-au text-au" target="_blank" href="https://facebook.com/bashirsharfadi">Facebook (102k)</a>
+      <a class="px-4 py-2 rounded-full border border-au text-au" target="_blank" href="https://facebook.com/ArewaUpdatesng">Arewa Updates Facebook</a>
+      <a class="px-4 py-2 rounded-full border border-au text-au" target="_blank" href="https://www.youtube.com/@ArewaUpdatesNG">YouTube</a>
+      <a class="px-4 py-2 rounded-full border border-au text-au" target="_blank" href="https://www.tiktok.com/@arewaupdatesng">TikTok</a>
+      <a class="px-4 py-2 rounded-full border border-au text-au" target="_blank" href="https://linkedin.com/in/bashirsharfadi">LinkedIn</a>
+      <a class="px-4 py-2 rounded-full border border-au text-au" target="_blank" href="https://wa.me/2349035830253">WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h2 class="text-3xl font-bold">About</h2>
+      <div class="section-bar my-4"></div>
+      <p>I’m a media professional and community-driven innovator from Northern Nigeria with 8+ years in journalism, content production, and public engagement. I lead <strong>Arewa Updates Media Hub LTD</strong>, a non-profit, AI-powered Hausa-language platform. I design training that helps journalists use AI ethically and effectively.</p>
+      <div class="mt-6 grid grid-cols-1 gap-3">
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">
+          <div class="flex justify-between text-sm"><span>Newsroom AI adoption</span><span>65% / 100%</span></div>
+          <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded"><div class="h-2 rounded bg-au" style="width:65%"></div></div>
+        </div>
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">
+          <div class="flex justify-between text-sm"><span>Training satisfaction</span><span>4.7 / 5</span></div>
+          <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded"><div class="h-2 rounded" style="width:94%; background: linear-gradient(90deg, var(--au-red), var(--au-yellow));"></div></div>
+        </div>
+        <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">
+          <div class="flex justify-between text-sm"><span>Campaigns delivered</span><span>30+ (annual pace)</span></div>
+          <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded"><div class="h-2 rounded bg-au" style="width:80%"></div></div>
+        </div>
+      </div>
+    </div>
+    <div><img class="rounded-2xl w-full object-cover" src="assets/images/bashir-working1.jpg" alt="Bashir working" loading="lazy"></div>
+  </section>
+
+  <!-- IMPACT -->
+  <section id="impact" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Impact</h2>
+    <div class="section-bar my-4"></div>
+    <div class="grid md:grid-cols-2 gap-8 items-start">
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">
+        <canvas id="trainedChart" height="150"></canvas>
+      </div>
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">
+        <canvas id="mixChart" height="150"></canvas>
+      </div>
+    </div>
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-5 gap-4 text-center">
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><div class="text-2xl font-bold" data-counter data-target="500000">0</div><div class="text-xs opacity-70">Reach</div></div>
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><div class="text-2xl font-bold" data-counter data-target="92">0</div><div class="text-xs opacity-70">Completion %</div></div>
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><div class="text-2xl font-bold" data-counter data-target="64">0</div><div class="text-xs opacity-70">Repeat bookings</div></div>
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><div class="text-2xl font-bold" data-counter data-target="40">0</div><div class="text-xs opacity-70">Workshops</div></div>
+      <div class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><div class="text-2xl font-bold" data-counter data-target="12">0</div><div class="text-xs opacity-70">States covered</div></div>
+    </div>
+
+    <div class="mt-10">
+      <ol class="relative border-s-2 border-au pl-6 space-y-6">
+        <li class="timeline-item opacity-0 translate-x-6 transition-all duration-700 reveal"><span class="absolute -left-2 top-0 w-3 h-3 rounded-full bg-au"></span> 💻 2015 — Social Media Consultancy, Web Design</li>
+        <li class="timeline-item opacity-0 translate-x-6 transition-all duration-700 reveal"><span class="absolute -left-2 w-3 h-3 rounded-full bg-au"></span> 🎙️ 2020 — Radio production & community programs</li>
+        <li class="timeline-item opacity-0 translate-x-6 transition-all duration-700 reveal"><span class="absolute -left-2 w-3 h-3 rounded-full bg-au"></span> 🤖 2023 — AI in Journalism</li>
+        <li class="timeline-item opacity-0 translate-x-6 transition-all duration-700 reveal"><span class="absolute -left-2 w-3 h-3 rounded-full bg-au"></span> 🏫 2024 — Kano State Informatics Institute, Arewa Data Science Academy</li>
+        <li class="timeline-item opacity-0 translate-x-6 transition-all duration-700 reveal"><span class="absolute -left-2 w-3 h-3 rounded-full bg-au"></span> 🚀 2025 — Launching Arewa Updates, ICBM DBI engagements</li>
+      </ol>
+    </div>
+  </section><!-- AWARDS --><!-- AWARDS -->
+  <section id="awards" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Awards & Recognition</h2>
+    <div class="section-bar my-4"></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <img src="assets/images/bashir-award-voa.jpg" alt="VOA Award" class="w-full h-96 object-cover rounded-2xl reveal" loading="lazy">
+      <img src="assets/images/bashir-award-dailytrust.jpg" alt="Daily Trust Award — Training 1" class="w-full h-96 object-cover rounded-2xl reveal" loading="lazy">
+      <img src="assets/images/bashir-award-dailytrust-2.jpg" alt="Daily Trust Award — Training 2" class="w-full h-96 object-cover rounded-2xl reveal" loading="lazy">
+    </div>
+  </section>
+
+
+  
+  <!-- SOCIAL EMBEDS (one row) -->
+  <section id="social-embeds" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Connect With Me</h2>
+    <div class="section-bar my-4"></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Facebook -->
+      <div class="flex justify-center">
+        <iframe 
+          src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fweb.facebook.com%2Fjournalistsharfadi%2F&tabs=timeline&width=380&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+          width="380" height="500" style="border:none;overflow:hidden" scrolling="no" frameborder="0"
+          allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+        </iframe>
+      </div>
+      <!-- TikTok -->
+      <div class="flex justify-center">
+        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@basheersharfadi"
+          data-unique-id="basheersharfadi" data-embed-type="creator"
+          style="max-width: 380px; min-width: 288px;">
+          <section><a target="_blank" href="https://www.tiktok.com/@basheersharfadi">@basheersharfadi</a></section>
+        </blockquote>
+        <script async src="https://www.tiktok.com/embed.js"></script>
+      </div>
+      <!-- LinkedIn -->
+      <div class="flex justify-center">
+        <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+        <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="light"
+             data-type="VERTICAL" data-vanity="basheersharfadi" data-version="v1">
+          <a class="badge-base__link LI-simple-link" href="https://www.linkedin.com/in/basheersharfadi/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- TRAININGS -->
+  <section id="trainings" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Trainings</h2>
+    <div class="section-bar my-4"></div>
+    <div class="flex gap-2 mb-4">
+      <button class="px-4 py-2 rounded-full border" data-tab="tab-ai">AI in Journalism</button>
+      <button class="px-4 py-2 rounded-full border" data-tab="tab-community">Content & Community</button>
+      <button class="px-4 py-2 rounded-full border" data-tab="tab-ngo">NGO/Public Sector</button>
+    </div>
+    <div id="tab-ai" data-tab-panel class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">
+      <div class="grid md:grid-cols-2 gap-6 items-center reveal">
+        <ul class="list-disc pl-5 space-y-1">
+          <li>Ethical AI workflows for newsrooms</li>
+          <li>Verification & attribution with AI tools</li>
+          <li>Story ideation, scripting, and edit acceleration</li>
+        </ul>
+        <img src="assets/images/bashir-training3.jpg" class="rounded-xl" alt="AI in Journalism" / loading="lazy">
+      </div>
+    </div>
+    <div id="tab-community" data-tab-panel class="hidden card p-4 rounded-xl bg-white/70 dark:bg-white/5">
+      <div class="grid md:grid-cols-2 gap-6 items-center reveal">
+        <ul class="list-disc pl-5 space-y-1">
+          <li>Content calendars & engagement tactics</li>
+          <li>Community moderation & growth</li>
+          <li>Analytics and ROI tracking</li>
+        </ul>
+        <img src="assets/images/bashir-training4.jpg" class="rounded-xl" alt="Content & Community" / loading="lazy">
+      </div>
+    </div>
+    <div id="tab-ngo" data-tab-panel class="hidden card p-4 rounded-xl bg-white/70 dark:bg-white/5">
+      <div class="grid md:grid-cols-2 gap-6 items-center reveal">
+        <ul class="list-disc pl-5 space-y-1">
+          <li>Impact storytelling for NGOs</li>
+          <li>Workflows for public sector comms</li>
+          <li>Data-driven campaign planning</li>
+        </ul>
+        <img src="assets/images/bashir-training5.jpg" class="rounded-xl" alt="NGO/Public Sector" / loading="lazy">
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="mt-8 space-y-3">
+      <details class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><summary class="cursor-pointer font-semibold">Do you issue certificates?</summary><p class="mt-2 opacity-90">Yes, certificates are issued for workshops and cohort trainings.</p></details>
+      <details class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><summary class="cursor-pointer font-semibold">Pricing</summary><p class="mt-2 opacity-90">Pricing depends on duration, travel, and deliverables. Request a quote via the form.</p></details>
+      <details class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5"><summary class="cursor-pointer font-semibold">On-site or remote?</summary><p class="mt-2 opacity-90">Both are available, with hybrid options.</p></details>
+    </div>
+  </section>
+
+    
+    <!-- MEDIA -->
+  <section id="media" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Media</h2>
+    <div class="section-bar my-4"></div>
+    <div class="columns-1 sm:columns-2 md:columns-3 gap-4 [column-fill:_balance]">
+
+      <a href="assets/images/bashir-training1.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-training1.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-training2.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-training2.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-training3.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-training3.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-event1.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-event1.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-group1.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-group1.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-award-voa.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-award-voa.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-award-dailytrust.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-award-dailytrust.jpg" alt="" loading="lazy"></a>
+      <a href="assets/images/bashir-award-dailytrust-2.jpg" class="glightbox" data-gallery="media"><img class="mb-4 rounded-xl w-full" src="assets/images/bashir-award-dailytrust-2.jpg" alt="" loading="lazy"></a>
+        </div>
+  </section>
+  <!-- TESTIMONIALS -->
+
+  <section id="testimonials" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Testimonials</h2>
+    <div class="section-bar my-4"></div>
+    <div class="grid md:grid-cols-3 gap-4">
+      <blockquote class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">“Bashir’s AI training transformed our newsroom workflow.”<div class="mt-2 text-sm opacity-70">— Editor, Kaduna</div></blockquote>
+      <blockquote class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">“Clear, practical, and inspiring sessions.”<div class="mt-2 text-sm opacity-70">— Producer, Kano</div></blockquote>
+      <blockquote class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5">“We immediately saw engagement growth.”<div class="mt-2 text-sm opacity-70">— NGO Comms Lead</div></blockquote>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold">Contact</h2>
+    <div class="section-bar my-4"></div>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <a href="https://wa.me/2349035830253" class="px-5 py-3 rounded-xl bg-au text-white inline-block">Chat on WhatsApp</a>
+        <div class="mt-4 space-y-1 text-sm">
+          <div>Email: <a class="underline" href="mailto:sharfaditech@gmail.com">sharfaditech@gmail.com</a></div>
+          <div>WhatsApp: <a class="underline" href="https://wa.me/2349035830253">+2349035830253</a></div>
+          <div>Location: Kano, Nigeria</div>
+        </div>
+      </div>
+      <form class="card p-4 reveal rounded-xl bg-white/70 dark:bg-white/5" action="#" method="POST">
+        <label class="block mb-2 text-sm">Name<input class="w-full p-2 rounded border mt-1" name="name" required></label>
+        <label class="block mb-2 text-sm">Email<input class="w-full p-2 rounded border mt-1" type="email" name="email" required></label>
+        <label class="block mb-2 text-sm">Organization<input class="w-full p-2 rounded border mt-1" name="org"></label>
+        <label class="block mb-2 text-sm">Which service?
+          <select class="w-full p-2 rounded border mt-1" name="service">
+            <option>AI in Journalism</option>
+            <option>Content & Community Strategy</option>
+            <option>NGO/Public Sector Workshops</option>
+          </select>
+        </label>
+        <label class="block mb-2 text-sm">Message<textarea class="w-full p-2 rounded border mt-1" name="message" rows="4" required></textarea></label>
+        <button class="mt-2 px-5 py-2 rounded-xl bg-au text-white">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-wrap items-center justify-between gap-4">
+      <div>© <span id="year"></span> Bashir Sani Abubakar</div>
+      <div class="flex flex-wrap gap-3 text-sm">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#impact" class="hover:underline">Impact</a>
+        <a href="#work" class="hover:underline">Work</a>
+        <a href="#trainings" class="hover:underline">Trainings</a>
+        <a href="#media" class="hover:underline">Media</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="fixed bottom-6 right-6 px-3 py-2 rounded-full bg-au text-white shadow">↑</button>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

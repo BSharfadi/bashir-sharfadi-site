@@ -1,0 +1,55 @@
+
+:root {
+  --au-red: #E11D48;     /* primary */
+  --au-yellow: #F59E0B;  /* accent */
+  --au-ink: #0F172A;     /* headings */
+  --au-slate: #111827;   /* dark bg */
+  --au-cream: #FFF7ED;   /* light bg */
+}
+
+/* Gradient bar for section headings */
+.section-bar {
+  height: 4px;
+  background: linear-gradient(90deg, var(--au-red), var(--au-yellow));
+  border-radius: 9999px;
+}
+
+/* Card hover */
+.card {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+
+/* Back-to-top */
+#backToTop { display:none; }
+
+
+/* --- Scroll reveal animations --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .6s ease, transform .6s ease;
+  will-change: opacity, transform;
+}
+.reveal.show {
+  opacity: 1;
+  transform: none;
+}
+/* Optional: stagger via inline style or nth-child if desired */
+
+
+/* --- Accessibility & focus styles --- */
+:focus-visible {
+  outline: 3px solid var(--au-yellow);
+  outline-offset: 2px;
+}
+
+/* Utility to apply transition delay via data-delay attr */
+.reveal { transition-delay: var(--reveal-delay, 0ms); }
+
+/* Mobile menu */
+.mobile-menu { display:none; }
+.mobile-menu.show { display:block; }
